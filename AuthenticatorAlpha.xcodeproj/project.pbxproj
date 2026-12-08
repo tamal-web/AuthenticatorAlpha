@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0A12B9C12CDE74A0005FC498 /* ClerkKit in Frameworks */ = {isa = PBXBuildFile; productRef = 0A12B9C02CDE74A0005FC498 /* ClerkKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		0A12B99E2CDE6FE2005FC498 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		0A12B98D2CDE6FE1005FC498 /* AuthenticatorAlpha.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AuthenticatorAlpha.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0A12B99D2CDE6FE2005FC498 /* AuthenticatorAlphaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AuthenticatorAlphaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0A12B9A72CDE6FE2005FC498 /* AuthenticatorAlphaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AuthenticatorAlphaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000001 /* Config/App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/App.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +57,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0A12B9C12CDE74A0005FC498 /* ClerkKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -75,6 +81,7 @@
 		0A12B9842CDE6FE1005FC498 = {
 			isa = PBXGroup;
 			children = (
+				AA0000000000000000000001 /* Config/App.xcconfig */,
 				0A12B98F2CDE6FE1005FC498 /* AuthenticatorAlpha */,
 				0A12B9A02CDE6FE2005FC498 /* AuthenticatorAlphaTests */,
 				0A12B9AA2CDE6FE2005FC498 /* AuthenticatorAlphaUITests */,
@@ -112,6 +119,7 @@
 			);
 			name = AuthenticatorAlpha;
 			packageProductDependencies = (
+				0A12B9C02CDE74A0005FC498 /* ClerkKit */,
 			);
 			productName = AuthenticatorAlpha;
 			productReference = 0A12B98D2CDE6FE1005FC498 /* AuthenticatorAlpha.app */;
@@ -195,6 +203,9 @@
 			);
 			mainGroup = 0A12B9842CDE6FE1005FC498;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0A12B9BF2CDE74A0005FC498 /* XCRemoteSwiftPackageReference "clerk-ios" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 0A12B98E2CDE6FE1005FC498 /* Products */;
 			projectDirPath = "";
@@ -390,6 +401,7 @@
 		};
 		0A12B9B22CDE6FE2005FC498 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA0000000000000000000001 /* Config/App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -399,6 +411,12 @@
 				DEVELOPMENT_TEAM = Z6FXYBVG8W;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Alpha;
+				INFOPLIST_KEY_ClerkPublishableKey = "$(CLERK_PUBLISHABLE_KEY)";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan authenticator QR codes to securely add your accounts.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock your authenticator vault and protect your codes.";
+				INFOPLIST_KEY_SyncAPIURL = "$(SYNC_API_URL)";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -419,6 +437,7 @@
 		};
 		0A12B9B32CDE6FE2005FC498 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA0000000000000000000001 /* Config/App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -428,6 +447,12 @@
 				DEVELOPMENT_TEAM = Z6FXYBVG8W;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Alpha;
+				INFOPLIST_KEY_ClerkPublishableKey = "$(CLERK_PUBLISHABLE_KEY)";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan authenticator QR codes to securely add your accounts.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock your authenticator vault and protect your codes.";
+				INFOPLIST_KEY_SyncAPIURL = "$(SYNC_API_URL)";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -558,6 +583,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0A12B9BF2CDE74A0005FC498 /* XCRemoteSwiftPackageReference "clerk-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/clerk/clerk-ios";
+			requirement = {
+				kind = exactVersion;
+				version = 1.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0A12B9C02CDE74A0005FC498 /* ClerkKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A12B9BF2CDE74A0005FC498 /* XCRemoteSwiftPackageReference "clerk-ios" */;
+			productName = ClerkKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0A12B9852CDE6FE1005FC498 /* Project object */;
 }

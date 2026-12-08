@@ -1,0 +1,17 @@
+{
+  "name": "alpha-sync-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "migrate": "node --env-file=.env src/migrate.js",
+    "check": "node --check src/index.js && node --check src/app.js && node --check src/repository.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@clerk/backend": "^3.36.2",
+    "@neondatabase/serverless": "^1.0.0"
+  }
+}

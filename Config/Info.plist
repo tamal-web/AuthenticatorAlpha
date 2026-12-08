@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>ClerkPublishableKey</key><string>$(CLERK_PUBLISHABLE_KEY)</string>
+    <key>SyncAPIURL</key><string>$(SYNC_API_URL)</string>
+    <key>NSCameraUsageDescription</key><string>Scan authenticator QR codes to securely add your accounts.</string>
+    <key>NSFaceIDUsageDescription</key><string>Unlock your authenticator vault and protect your codes.</string>
+</dict></plist>

@@ -1,0 +1,6 @@
+// Only public client configuration belongs here.
+CLERK_PUBLISHABLE_KEY = pk_test_bm9ybWFsLXN0dWQtNDI2OC5jbGVyay5hY2NvdW50cy5kZXYk
+// Set to your deployed HTTPS backend base URL in Local.xcconfig.
+// In xcconfig files, escape URL slashes as https:/$()/your-host.example
+SYNC_API_URL =
+#include? "Local.xcconfig"
